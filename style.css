@@ -43,14 +43,18 @@ header .container {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 15px 20px;
+  padding: 10px 20px;
 }
 
-.logo {
-  font-weight: 700;
-  font-size: 1.6em;
-  color: var(--primary-color);
-  text-decoration: none;
+/* Logo Resim Ayarları */
+.logo-img-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  height: 55px;
+  width: auto;
 }
 
 header nav ul {
@@ -162,14 +166,14 @@ header nav a:hover {
 /* Hizmetler Alanı */
 .services {
   padding: 80px 0;
-  background-color: var(--card-background); /* Beyaz arka plan */
+  background-color: var(--card-background);
 }
 
 .services .container {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 30px; /* Boşlukları ayarla */
+  gap: 30px;
   text-align: center;
 }
 
@@ -177,8 +181,8 @@ header nav a:hover {
   display: flex;
   flex-direction: column;
   align-items: center;
-  flex-basis: calc(16.66% - 25px); /* Her satırda 6 eleman için */
-  padding: 20px 10px; /* İç boşluklar */
+  flex-basis: calc(16.66% - 25px);
+  padding: 20px 10px;
   border-radius: 10px;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   cursor: pointer;
@@ -186,13 +190,13 @@ header nav a:hover {
 
 .service-item:hover {
   transform: translateY(-5px);
-  box-shadow: 0 5px 15px rgba(0,0,0,0.08); /* Hafif gölge */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
 }
 
 .service-item .icon-wrapper {
   width: 90px;
   height: 90px;
-  border: 2px solid var(--secondary-color); /* Mavi daire çerçeve */
+  border: 2px solid var(--secondary-color);
   border-radius: 50%;
   display: flex;
   justify-content: center;
@@ -202,44 +206,44 @@ header nav a:hover {
 }
 
 .service-item:hover .icon-wrapper {
-  background-color: var(--secondary-color); /* Hover'da içini doldur */
+  background-color: var(--secondary-color);
   border-color: var(--secondary-color);
 }
 
 .service-item i {
-  font-size: 2.5em; /* İkon boyutu */
-  color: var(--secondary-color); /* Mavi ikon rengi */
+  font-size: 2.5em;
+  color: var(--secondary-color);
   transition: color 0.3s ease;
 }
 
 .service-item:hover i {
-  color: var(--white-color); /* Hover'da ikon rengi beyaz */
+  color: var(--white-color);
 }
 
 .service-item h3 {
-  font-size: 1.1em; /* Başlık boyutu */
+  font-size: 1.1em;
   margin-bottom: 5px;
   color: var(--heading-color);
 }
 
 .service-item p {
-  font-size: 0.9em; /* Açıklama metni boyutu */
+  font-size: 0.9em;
   color: var(--text-color);
   line-height: 1.4;
-  max-width: 120px; /* Metin genişliğini sınırla */
+  max-width: 120px;
 }
 
 /* Başarılarımız Alanı - KOYU TEMA */
 .achievements {
   padding: 80px 0;
   text-align: center;
-  background-color: var(--primary-color); /* Koyu mavi arka plan */
+  background-color: var(--primary-color);
 }
 
 .achievements h2 {
   font-size: 2.8em;
   margin-bottom: 50px;
-  color: var(--white-color); /* Başlık rengi beyaz */
+  color: var(--white-color);
 }
 
 .achievement-grid {
@@ -255,12 +259,12 @@ header nav a:hover {
   height: 250px;
   border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.3); /* Gölgeyi belirginleştir */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
   transition: transform 0.3s ease;
 }
 
 .achievement-card:hover {
-  transform: scale(1.05); /* Yakınlaşma efekti */
+  transform: scale(1.05);
 }
 
 .achievement-card img {
@@ -311,7 +315,7 @@ header nav a:hover {
   background: var(--background-color);
   padding: 30px;
   border-radius: 10px;
-  border-top: 4px solid var(--secondary-color); /* Üstte renkli çizgi */
+  border-top: 4px solid var(--secondary-color);
   box-shadow: 0 6px 15px rgba(0,0,0,0.05);
   flex-basis: calc(33.3% - 20px);
   display: flex;
@@ -373,15 +377,15 @@ footer {
   .hero h1 { font-size: 3em; }
   .hero p { max-width: 100%; }
   .hero-overlay { background: rgba(10, 37, 64, 0.8); }
-  .service-item { flex-basis: calc(33.3% - 20px); } /* Mobilde 3'lü sıra */
+  .service-item { flex-basis: calc(33.3% - 20px); }
   .testimonial-card { flex-basis: calc(50% - 15px); }
 }
 
 @media (max-width: 768px) {
   header nav ul { display: none; }
-  .logo { font-size: 1.4em; }
+  .logo-img { height: 45px; }
   .hero h1 { font-size: 2.2em; }
   .hero p { font-size: 1em; }
-  .service-item { flex-basis: calc(50% - 15px); } /* Daha küçük ekranlarda 2'li sıra */
+  .service-item { flex-basis: calc(50% - 15px); }
   .achievement-card, .testimonial-card { flex-basis: 100%; }
 }
