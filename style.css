@@ -1,0 +1,387 @@
+/* Genel Ayarlar ve Yeniden Düzenlenmiş Renk Paleti */
+:root {
+  --primary-color: #0a2540;      /* Ana Koyu Mavi */
+  --secondary-color: #007bff;     /* Vurgu Mavisi */
+  --accent-color: #f0ad4e;       /* Vurgu Turuncusu (CTA) */
+  --background-color: #f0f2f5;   /* Daha belirgin, modern açık gri arka plan */
+  --card-background: #ffffff;    /* Kartların ve bölümlerin beyaz arka planı */
+  --text-color: #333;            /* Ana metin rengi */
+  --heading-color: #1d3557;      /* Başlıklar için biraz daha yumuşak bir lacivert */
+  --white-color: #ffffff;        /* Beyaz metin */
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  color: var(--text-color);
+  background-color: var(--background-color);
+  scroll-behavior: smooth;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h1, h2, h3 {
+  color: var(--heading-color);
+  font-weight: 700;
+}
+
+/* Header ve Navigasyon */
+header {
+  background: var(--card-background);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.6em;
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+header nav ul li {
+  margin-left: 30px;
+}
+
+header nav a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+header nav a:hover {
+  color: var(--secondary-color);
+}
+
+.cta-button-nav {
+  background-color: var(--accent-color);
+  color: var(--white-color) !important;
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.cta-button-nav:hover {
+  background-color: #e69524;
+}
+
+/* Hero Alanı */
+.hero {
+  background-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding: 100px 0;
+  color: var(--white-color);
+  overflow: hidden;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(10, 37, 64, 0.85) 0%, rgba(10, 37, 64, 0.6) 50%, rgba(10, 37, 64, 0.2) 100%);
+  z-index: 1;
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.hero-content {
+  flex: 0 0 55%;
+  max-width: 55%;
+  text-align: left;
+}
+
+.hero h1 {
+  font-size: 3.8em;
+  margin-bottom: 20px;
+  line-height: 1.1;
+  color: var(--white-color);
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+.hero p {
+  font-size: 1.4em;
+  margin-bottom: 40px;
+  opacity: 0.95;
+  max-width: 80%;
+}
+
+.cta-button-hero {
+  background-color: var(--accent-color);
+  color: var(--white-color);
+  padding: 18px 35px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 1.2em;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  display: inline-block;
+}
+
+.cta-button-hero:hover {
+  background-color: #e69524;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Hizmetler Alanı */
+.services {
+  padding: 80px 0;
+  background-color: var(--card-background); /* Beyaz arka plan */
+}
+
+.services .container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px; /* Boşlukları ayarla */
+  text-align: center;
+}
+
+.service-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-basis: calc(16.66% - 25px); /* Her satırda 6 eleman için */
+  padding: 20px 10px; /* İç boşluklar */
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.service-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08); /* Hafif gölge */
+}
+
+.service-item .icon-wrapper {
+  width: 90px;
+  height: 90px;
+  border: 2px solid var(--secondary-color); /* Mavi daire çerçeve */
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.service-item:hover .icon-wrapper {
+  background-color: var(--secondary-color); /* Hover'da içini doldur */
+  border-color: var(--secondary-color);
+}
+
+.service-item i {
+  font-size: 2.5em; /* İkon boyutu */
+  color: var(--secondary-color); /* Mavi ikon rengi */
+  transition: color 0.3s ease;
+}
+
+.service-item:hover i {
+  color: var(--white-color); /* Hover'da ikon rengi beyaz */
+}
+
+.service-item h3 {
+  font-size: 1.1em; /* Başlık boyutu */
+  margin-bottom: 5px;
+  color: var(--heading-color);
+}
+
+.service-item p {
+  font-size: 0.9em; /* Açıklama metni boyutu */
+  color: var(--text-color);
+  line-height: 1.4;
+  max-width: 120px; /* Metin genişliğini sınırla */
+}
+
+/* Başarılarımız Alanı - KOYU TEMA */
+.achievements {
+  padding: 80px 0;
+  text-align: center;
+  background-color: var(--primary-color); /* Koyu mavi arka plan */
+}
+
+.achievements h2 {
+  font-size: 2.8em;
+  margin-bottom: 50px;
+  color: var(--white-color); /* Başlık rengi beyaz */
+}
+
+.achievement-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.achievement-card {
+  position: relative;
+  width: 350px;
+  height: 250px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3); /* Gölgeyi belirginleştir */
+  transition: transform 0.3s ease;
+}
+
+.achievement-card:hover {
+  transform: scale(1.05); /* Yakınlaşma efekti */
+}
+
+.achievement-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: opacity 0.3s ease;
+}
+
+.achievement-card:hover img {
+  opacity: 0.8;
+}
+
+.achievement-card .overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  color: var(--white-color);
+  padding: 30px 15px 15px 15px;
+  font-size: 1.3em;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Müşteri Yorumları (Testimonials) */
+.testimonials {
+  padding: 80px 0;
+  background-color: var(--card-background);
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 2.8em;
+  margin-bottom: 50px;
+}
+
+.testimonials-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.testimonial-card {
+  background: var(--background-color);
+  padding: 30px;
+  border-radius: 10px;
+  border-top: 4px solid var(--secondary-color); /* Üstte renkli çizgi */
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+  flex-basis: calc(33.3% - 20px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 280px;
+}
+
+.testimonial-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 3px solid var(--white-color);
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.testimonial-card blockquote {
+  font-size: 1.1em;
+  font-style: italic;
+  margin: 0 0 15px 0;
+  padding: 0;
+  color: var(--text-color);
+}
+
+.testimonial-card cite {
+  display: block;
+  font-weight: 600;
+  color: var(--heading-color);
+  margin-top: auto;
+}
+
+/* Footer */
+footer {
+  background: var(--primary-color);
+  color: var(--white-color);
+  text-align: center;
+  padding: 25px 0;
+  font-size: 0.9em;
+}
+
+/* Animasyon Stilleri */
+.animate-text, .animate-button, .animate-on-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.animate-text.is-visible, .animate-button.is-visible, .animate-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive Düzenlemeler */
+@media (max-width: 992px) {
+  .hero .container { justify-content: center; }
+  .hero-content { max-width: 80%; flex: 0 0 80%; text-align: center; }
+  .hero h1 { font-size: 3em; }
+  .hero p { max-width: 100%; }
+  .hero-overlay { background: rgba(10, 37, 64, 0.8); }
+  .service-item { flex-basis: calc(33.3% - 20px); } /* Mobilde 3'lü sıra */
+  .testimonial-card { flex-basis: calc(50% - 15px); }
+}
+
+@media (max-width: 768px) {
+  header nav ul { display: none; }
+  .logo { font-size: 1.4em; }
+  .hero h1 { font-size: 2.2em; }
+  .hero p { font-size: 1em; }
+  .service-item { flex-basis: calc(50% - 15px); } /* Daha küçük ekranlarda 2'li sıra */
+  .achievement-card, .testimonial-card { flex-basis: 100%; }
+}
